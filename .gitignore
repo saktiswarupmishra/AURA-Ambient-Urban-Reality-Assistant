@@ -1,0 +1,64 @@
+# ═══════════════════════════════════════════════════════
+#  AURA — .gitignore
+# ═══════════════════════════════════════════════════════
+
+# ─── Python ───────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+venv/
+.venv/
+env/
+
+# ─── Node.js ──────────────────────────────────────────
+node_modules/
+.next/
+out/
+.turbo/
+npm-debug.log*
+
+# ─── Environment ──────────────────────────────────────
+.env
+.env.local
+.env.production
+*.env
+
+# ─── IDE ──────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ─── OS ───────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ─── Docker ───────────────────────────────────────────
+docker-compose.override.yml
+
+# ─── ML Artifacts ─────────────────────────────────────
+ml/weights/
+ml/checkpoints/
+ml/data/
+*.onnx
+*.engine
+*.trt
+*.pt
+*.pth
+wandb/
+
+# ─── Logs ─────────────────────────────────────────────
+logs/
+*.log
+
+# ─── Coverage ─────────────────────────────────────────
+htmlcov/
+.coverage
+coverage.xml
